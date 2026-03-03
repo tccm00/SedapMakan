@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AddRemoveUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BrowseMenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChefDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChefLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomerHomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EditProfileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EWalletReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FeedbackForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainMainPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OrderHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RefundRequest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SalesReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SignUpForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TopUpForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UpdateOwnProfileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UpdateProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UpdateUserProfileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewOrders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
